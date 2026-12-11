@@ -11,5 +11,34 @@
     "tipo": "Infantil",
     "imagen": "img/atuendos/vestido_folclore_violeta.webp",
     "whatsapp": "https://wa.me/?text=Hola%2C%20quiero%20consultar%20por%20el%20vestido%20de%20folclore%20infantil"
+  },
+  
+  {
+    "nombre": "Vestido Folclore Rosa",
+    "tipo": "Infantil",
+    "imagen": "img/atuendos/atuendo_rosa.webp",
+    "whatsapp": "https://wa.me/?text=Hola%2C%20quiero%20consultar%20por%20el%20vestido%20de%20folclore%20infantil"
+  },
+  
+  {
+    "nombre": "Vestido Folclore Rojo",
+    "tipo": "Infantil",
+    "imagen": "img/atuendos/atuendo_rojo.webp",
+    "whatsapp": "https://wa.me/?text=Hola%2C%20quiero%20consultar%20por%20el%20vestido%20de%20folclore%20infantil"
+  },
+  
+  {
+    "nombre": "Vestido Folclore Floreado",
+    "tipo": "Infantil",
+    "imagen": "img/atuendos/atuendo_floreado.webp",
+    "whatsapp": "https://wa.me/?text=Hola%2C%20quiero%20consultar%20por%20el%20vestido%20de%20folclore%20infantil"
+  },
+  
+  {
+    "nombre": "Vestido Folclore Rosa Claro",
+    "tipo": "Infantil",
+    "imagen": "img/atuendos/atuendo_rosa_claro.webp",
+    "whatsapp": "https://wa.me/?text=Hola%2C%20quiero%20consultar%20por%20el%20vestido%20de%20folclore%20infantil"
   }
+  
 ]
